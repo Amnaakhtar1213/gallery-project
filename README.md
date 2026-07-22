@@ -27,13 +27,13 @@ This is gallery application made with *REACT* AND *TAILWIND*.here i pracitcs how
 
 ## SCREENSHOT 📸
 
-- [Click here to see application screenshot]()
+- [Click here to see application screenshot](./src/assets/ss.png)
 
 ----------------------------------------
 
 ## LIVE DEMO 🌐
 
-- [Click here for application live-demo link]()
+- [Click here for application live-demo link](https://amnaakhtar1213.github.io/gallery-project/)
 
 -------------------------------------------------
 
