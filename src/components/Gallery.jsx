@@ -36,7 +36,8 @@ const clickMe = async () => {
     <div className="bg-black overflow-auto px-20 py-10 h-screen">
       <h1 className="text-white font-bold text-4xl flex items-center justify-center mb-8">UNSPLASH PHOTO GALLERY</h1>
       <div className="flex flex-wrap gap-5 font-bold">{printData}</div>
-      <div className="flex justify-center items-center gap-5 p-4">
+
+      <div className="flex justify-center items-center border-t-1 border-gray-900 gap-5 p-4 mt-5">
         <button onClick={() => {
           if(index > 1){
             setIndex(index - 1)
